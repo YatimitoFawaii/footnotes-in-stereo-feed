@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <html:script src="/static/rss/xslt-polyfill-1.0.38.min.js" />
   <channel>
     <title>Footnotes in Stereo</title>
     <link>https://www.patreon.com/collection/2250512</link>
@@ -16,8 +17,8 @@
     <itunes:category text="Education" />
     <language>en-US</language>
     <copyright>2026 Zelda Rey Skywalker</copyright>
-    <pubDate>Thu, 10 Dec 2026 05:42:36 +0000</pubDate>
-    <lastBuildDate>Thu, 10 Dec 2026 05:42:36 +0000</lastBuildDate>
+    <pubDate>Fri, 11 Dec 2026 07:37:50 +0000</pubDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:37:50 +0000</lastBuildDate>
     <generator>Footnotes in Stereo feed mirror</generator>
     <image>
       <url>https://yatimitofawaii.github.io/footnotes-in-stereo-feed/art/cover.jpg</url>
